@@ -1,31 +1,38 @@
-<img src="haydato-icon.svg" width="72" height="72" alt="Logo de Haydato">
-
 # Haydato
 
-Haydato ofrece una API para integrar datos tributarios, de identidad y de tipo de cambio de Perú en tiendas, sistemas de facturación y ERP. Los conectores de esta organización llevan la consulta RUC a las herramientas que usa cada equipo.
+**API de RUC, DNI y tipo de cambio para Perú**
 
-[Portal de Haydato](https://haydato.com/) · [Documentación de la API](https://haydato.com/documentacion) · [Descargar OpenAPI](https://haydato.com/openapi.json)
+Integramos consultas de datos en sistemas ERP, tiendas en línea y aplicaciones empresariales. También desarrollamos plataformas web para operaciones como la venta de entradas y la gestión de catálogos.
 
-## Prioridad de desarrollo
+[Visita haydato.com](https://haydato.com/) · [Documentación de la API](https://haydato.com/documentacion) · [Guía de consulta de RUC](https://haydato.com/blog/consultar-ruc-api)
 
-**Odoo Enterprise** es la línea principal del conector ERP. El módulo consulta el RUC desde Contactos y muestra la razón social, el estado y la condición sin cambiar el nombre del contacto. Trabajamos en una rama por versión mayor, con manifiestos y pruebas separados por serie. Usa la rama que coincide con tu instalación.
+## Implementaciones del equipo
 
-[Repositorio de Odoo](https://github.com/haydato/haydato-odoo) · [16.0](https://github.com/haydato/haydato-odoo/tree/16.0) · [17.0](https://github.com/haydato/haydato-odoo/tree/17.0) · [18.0](https://github.com/haydato/haydato-odoo/tree/18.0) · [19.0](https://github.com/haydato/haydato-odoo/tree/19.0) · [20.0](https://github.com/haydato/haydato-odoo/tree/20.0)
+### Interbank
 
-## Repositorios prioritarios
+Integramos las consultas de DNI con su sistema ERP.
 
-| Repositorio | Qué encontrarás |
-| --- | --- |
-| [Odoo Enterprise](https://github.com/haydato/haydato-odoo) | Módulo de Contactos, ramas por versión y procedimiento de validación. |
-| [Catálogo de integraciones](https://github.com/haydato/haydato-integraciones) | Punto de entrada a conectores, descargas e instrucciones. |
-| [WordPress](https://github.com/haydato/haydato-wordpress) | Plugin para consultar RUC desde la administración de WordPress. |
-| [WooCommerce](https://github.com/haydato/haydato-woocommerce) | Extensión para acceder a la consulta fiscal desde un pedido. |
-| [VTEX IO](https://github.com/haydato/haydato-vtex-io) | Cliente TypeScript para consultar RUC desde el servidor de una aplicación de tienda. |
+### Promart
 
-## Primera consulta
+Conectamos su sistema de gestión con el servicio de consultas de DNI.
 
-1. Crea una cuenta en Haydato y copia la clave de API desde el panel.
-2. Coloca la clave en la configuración de servidor de tu conector.
-3. Consulta un RUC autorizado y revisa los datos fiscales devueltos.
+### Entryx
 
-[Guía de primera consulta](https://haydato.com/#primera-consulta) · [Endpoint de RUC](https://haydato.com/documentacion#endpoint-ruc)
+Desarrollamos una plataforma de venta de entradas y control de asistencia.
+
+### Epik Project
+
+Desarrollamos una plataforma web para eventos y comunidad.
+
+### Imporisel
+
+Desarrollamos el sitio web corporativo y el catálogo de repuestos.
+
+## Conectores de consulta RUC
+
+- [Odoo Enterprise](https://github.com/haydato/haydato-odoo) — Consulta de RUC desde Contactos, con ramas por versión de Odoo.
+- [WordPress](https://github.com/haydato/haydato-wordpress) — Consulta de RUC desde el panel de administración.
+- [WooCommerce](https://github.com/haydato/haydato-woocommerce) — Acceso a la consulta fiscal desde un pedido.
+- [VTEX IO](https://github.com/haydato/haydato-vtex-io) — Cliente TypeScript para consultar RUC desde el servidor de una tienda.
+
+[Ver el catálogo de integraciones](https://github.com/haydato/haydato-integraciones) · [Descargar la especificación OpenAPI](https://haydato.com/openapi.json)
