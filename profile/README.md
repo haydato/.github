@@ -1,5 +1,3 @@
-# Haydato
-
 **API de RUC, DNI y tipo de cambio para Perú**
 
 Integramos consultas de datos en sistemas ERP, tiendas en línea y aplicaciones empresariales. También desarrollamos plataformas web para operaciones como la venta de entradas y la gestión de catálogos.
